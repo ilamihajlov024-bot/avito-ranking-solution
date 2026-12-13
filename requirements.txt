@@ -1,0 +1,16 @@
+numpy
+pandas
+pyarrow
+scipy
+scikit-learn
+joblib
+threadpoolctl
+catboost
+lightgbm
+matplotlib
+torch
+transformers
+sentence-transformers
+duckdb
+tqdm
+jupyter

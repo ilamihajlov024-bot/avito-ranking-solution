@@ -1,0 +1,15 @@
+ranking_project/
+e53_project/
+downloads/
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+*.zip
+*.parquet
+*.cbm
+*.npy
+*.joblib
+*.csv.gz
+submission*.csv
+submission*.txt
+.env
